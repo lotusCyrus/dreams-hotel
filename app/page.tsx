@@ -391,11 +391,11 @@ export default function HotelPage() {
               <div className="space-y-2 text-background/80">
                 <div className="flex items-center gap-2">
                   <MapPin className="h-4 w-4" />
-                  <span>123 Luxury Avenue, City Center</span>
+                  <span>123 Luxury Avenue, Lagos City Center</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Phone className="h-4 w-4" />
-                  <span>+1 (555) 123-4567</span>
+                  <span>+234911234567</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Mail className="h-4 w-4" />
