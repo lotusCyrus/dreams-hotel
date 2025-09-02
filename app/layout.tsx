@@ -3,6 +3,7 @@ import type { Metadata } from "next"
 import { Playfair_Display, Source_Sans_3 } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import { Suspense } from "react"
+import Navbar from "../components/Navbar"
 import "./globals.css"
 
 const playfairDisplay = Playfair_Display({
@@ -33,10 +34,15 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`font-sans ${playfairDisplay.variable} ${sourceSans.variable}`}>
-        <Suspense fallback={null}>{children}</Suspense>
-        <Analytics />
-      </body>
+        <body className={`font-sans ${playfairDisplay.variable} ${sourceSans.variable}`}>
+          {/* Top Navbar */}
+          <Navbar />
+          <div style={{ paddingTop: '4rem' }}>
+            {/* Add padding to prevent content being hidden behind fixed navbar */}
+            <Suspense fallback={null}>{children}</Suspense>
+          </div>
+          <Analytics />
+        </body>
     </html>
   )
 }
